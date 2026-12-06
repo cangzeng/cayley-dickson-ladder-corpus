@@ -1,0 +1,4 @@
+sha256  file
+2ff72a894090a287e1d08ef3583d674c2690f37de8ee2b1bf8c858863bcd7ca9  attachments/The Cayley--Dickson Ladder 1; Four-Step Loss and Termination.pdf
+ed3865857a11fb73ca0775aec56be84820b5a21a41e3c62245dec2a00ed07dbf  attachments/The Cayley--Dickson Ladder 2; Uniformity Verification of CD Doubling---Adjointness, Witness Propagation, and Invariant Degradation.pdf
+f3754b9de88f263efd2aaff364fbb3df19b99bbf844e795031eb181029ff7400  attachments/The Cayley--Dickson Ladder 3; Termination of Loss and Proliferation of Degeneration---The Machine-Checked Structure.pdf
